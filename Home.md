@@ -4,9 +4,9 @@ BulMultiverse is an ultra-optimized lightweight world management plugin. Compati
 
 # Features
 
-Create world with customizable settings (e.g seed, difficulty, etc).
-Modify Existing World Settings (e.g, difficulty, PvP, etc).
-Teleport between world.
-Load existing world.
-List loaded worlds.
-Disable invalid world names (e.g, "plugins").
+* Create world with customizable settings (e.g seed, difficulty, etc).
+* Modify Existing World Settings (e.g, difficulty, PvP, etc).
+* Teleport between world.
+* Load existing world.
+* List loaded worlds.
+* Disable invalid world names (e.g, "plugins").
