@@ -1,0 +1,13 @@
+<img id="commands" src="https://img.shields.io/badge/Commands-50C878?style=for-the-badge" alt="Commands" style="pointer-events: none;">
+
+| Command                         | Description                                                       |
+|---------------------------------|-------------------------------------------------------------------|
+| bmv create [World Name] (Flags) | Create a world with the given name and optionals flags            |
+| bmv load [World Name]           | Load the target existing world                                    |
+| bmv unload [World Name]         | UnLoad the target existing world (This doesn't remove the folder) |
+| bmv set [World Name] [Flag]     | Set the flag for the target world                                 |
+| bmv tp [World Name]             | Teleport to the target world                                      |
+| bmv list                        | List all the worlds managed by BulMultiverse                      |
+| bmv infos (World Name)          | Display actual settings for the world                             |
+| bmv help                        | Display the in-game help                                          |
+| bmv flags                       | Display all the availables flag                                   |
