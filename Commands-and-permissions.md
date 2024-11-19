@@ -11,3 +11,10 @@
 | bmv infos (World Name)          | Display actual settings for the world                             |
 | bmv help                        | Display the in-game help                                          |
 | bmv flags                       | Display all the availables flag                                   |
+
+<img id="permission" src="https://img.shields.io/badge/Permission-50C878?style=for-the-badge" alt="Permission" style="pointer-events: none;">
+
+The permission **`bulmultiverse.admin`** grants access to all commands.
+
+However, you can also assign permissions for specific commands using the following syntax: bulmultiverse.COMMAND_NAME. For example, to grant permission only for
+_/bmv tp_ command, set the permission **`bulmultiverse.tp`**, for the _/bmv list_ command **`bulmultiverse.list`** and so on..
