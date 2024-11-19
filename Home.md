@@ -1,4 +1,6 @@
-![](https://camo.githubusercontent.com/48f6762e7bfa491766983e096f20472f26b3a89bfc9018efe73c3bf31aa6d0da/68747470733a2f2f692e676f6f706963732e6e65742f373762766d612e706e67)
+<p align="center">
+    <img src="https://i.goopics.net/77bvma.png" width="256">
+</p>
 
 # What is BulMultiverse
 
