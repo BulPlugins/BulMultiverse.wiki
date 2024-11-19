@@ -4,7 +4,7 @@
 
 <img id="what" src="https://img.shields.io/badge/Presentation-50C878?style=for-the-badge" alt="What" style="pointer-events: none;">
 
-BulMultiverse is an **ultra-optimized lightweight world management** plugin. Compatible with version 1.7 to the Latest Minecrat version. Unlike the other world manager plugin, BulMultiverse is designed to be lean and efficient, without any unnecessary listeners.. This plugin don't contain and** will never contain any listeners** for any reason.
+BulMultiverse is an **ultra-optimized lightweight world management** plugin. Compatible with version 1.7 to the Latest Minecraft version. Unlike the other world manager plugin, BulMultiverse is designed to be lean and efficient, without any unnecessary listeners.. This plugin don't contain and** will never contain any listeners** for any reason.
 
 <img id="features" src="https://img.shields.io/badge/Features-50C878?style=for-the-badge" alt="Features" style="pointer-events: none;">
 
