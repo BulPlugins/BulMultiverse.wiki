@@ -1,6 +1,6 @@
 <img id="commands" src="https://img.shields.io/badge/Commands-50C878?style=for-the-badge" alt="Commands" style="pointer-events: none;">
 
-_[] = mandatory parameter_
+_[] = required parameter_
 _() = optional parameter_
 
 | Command                         | Description                                                       |
