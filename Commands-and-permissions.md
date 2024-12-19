@@ -6,7 +6,7 @@
 | bmv load [World Name]           | Load the target existing world                                    |
 | bmv unload [World Name]         | UnLoad the target existing world (This doesn't remove the folder) |
 | bmv set [World Name] [Flag]     | Set the flag for the target world                                 |
-| bmv tp [World Name]             | Teleport to the target world                                      |
+| bmv tp [World Name] (player)    | Teleport to the target world                                      |
 | bmv list                        | List all the worlds managed by BulMultiverse                      |
 | bmv infos (World Name)          | Display actual settings for the world                             |
 | bmv help                        | Display the in-game help                                          |
