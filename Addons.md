@@ -26,6 +26,10 @@ WORK IN PROGRESS. To be notified join the discord https://discord.gg/wxnTV68dX2
 
 WORK IN PROGRESS. To be notified join the discord https://discord.gg/wxnTV68dX2
 
+#### WorldCreatureManager
+
+WORK IN PROGRESS. To be notified join the discord https://discord.gg/wxnTV68dX2
+
 #### LinkPortal
 
 This addon allow you to link nether or end portal to specific world.. [Download page](https://www.spigotmc.org/resources/119396/ "Click to download")
