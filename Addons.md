@@ -7,7 +7,7 @@ So the default BulMultiverse.jar is very light and optimized, but what if you wa
 To address this, I've created a robust addons system. This means you can add a specific .jar file (for example, PerWorldInventory.jar)
 to the 'addons' folder within the BulMultiverse directory, and you'll have a new feature: PerWorldInventory!
 
-Below the available micro-addons:
+Below the available addons:
 
 #### VoidWorld
 
